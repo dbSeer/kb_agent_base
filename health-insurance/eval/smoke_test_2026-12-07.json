@@ -1,0 +1,146 @@
+[
+ {
+  "question": "When is open enrollment for 2026 ACA marketplace plans, and what happens if I miss it?",
+  "answer": "The excerpts don't cover open enrollment for 2026 plan-year coverage. They cover the enrollment period that starts November 1, 2026, for coverage beginning in 2027.\n\n**Dates for the 2026-27 enrollment period**\n- UnitedHealthcare says open enrollment typically runs November 1 to January 15 in most states. Enrolling by December 15, 2026 starts coverage January 1, 2027, and enrolling by January 15, 2027 starts coverage February 1, 2027 [1][2].\n- Oscar lists open enrollment as November 1, 2026 to December 15, 2026 [3]. This differs from UnitedHealthcare's January 15 end date, and the excerpts don't explain why.\n\n**If you miss it**\n- You generally need a Special Enrollment Period, which requires a qualifying life event [1]. Examples include marriage, having or adopting a baby, moving, losing employer coverage, turning 26, or no longer being eligible for Medicaid or CHIP [1][6].\n- Coverage start dates for a Special Enrollment Period vary. For some events, such as marriage, coverage can start the first day of the month after you",
+  "sources": [
+   "unitedhealthcare/uhc-aca-how-to-enroll.html",
+   "unitedhealthcare/uhc-aca-how-to-enroll.html",
+   "oscar/oscar-blog-preparing-for-navigating-open-enrollment.html",
+   "humana/humana-medicare-open-enrollment-aep-guide.html",
+   "humana/humana-medicare-open-enrollment-aep-guide.html",
+   "unitedhealthcare/uhc-aca-how-to-enroll.html"
+  ],
+  "scores": [
+   0.8,
+   0.749,
+   0.634,
+   0.609,
+   0.573,
+   0.543
+  ]
+ },
+ {
+  "question": "What is the difference between a deductible, a copay and an out-of-pocket maximum?",
+  "answer": "**Deductible:** The amount you pay for covered healthcare services before your plan begins to pay. For example, with a $4,000 deductible, you pay out of pocket until you reach $4,000, and then your plan starts sharing costs [6]. An individual deductible applies just to you. A family deductible is the amount your whole family pays before insurance starts covering costs [3].\n\n**Copay:** A flat, fixed fee you pay for certain services, such as a doctor's visit or a prescription [3]. For example, it might be $25 for a doctor visit [6]. You pay it each time you visit the doctor or fill a prescription, and in some cases it counts toward your deductible [2].\n\n**Out-of-pocket maximum:** The most you could pay for covered medical expenses in a plan year. It includes what you spend on deductibles, copays, and coinsurance [4][5]. Once you reach it, your health plan pays your covered medical and prescription costs for the rest of the year [4].\n\n**Example:** With a $3,000 deductible, 20% coinsurance, and a $6,350 out-of-pocket maximum, you pay the first $3,000. You then pay 20% of covered costs until you reach the $6,350 limit, after which the plan covers 100% of eligible expenses for the year [1].",
+  "sources": [
+   "cigna/cigna-copays-deductibles-coinsurance.html",
+   "cigna/cigna-copays-deductibles-coinsurance.html",
+   "aetna/aetna-premiums-deductibles-coinsurance-copays.html",
+   "cigna/cigna-copays-deductibles-coinsurance.html",
+   "general/healthcare-gov-glossary-out-of-pocket-maximum.html",
+   "oscar/oscar-blog-preparing-for-navigating-open-enrollment.html"
+  ],
+  "scores": [
+   0.822,
+   0.763,
+   0.668,
+   0.636,
+   0.628,
+   0.548
+  ]
+ },
+ {
+  "question": "What is the difference between an HMO and a PPO plan?",
+  "answer": "**Main differences between HMO and PPO plans (per the Humana excerpts):**\n\n- **Cost:** HMOs typically have lower monthly premiums and lower out-of-pocket costs. PPOs tend to have higher premiums and out-of-pocket costs in exchange for flexibility [1][5].\n- **Primary care physician (PCP):** HMOs require you to choose an in-network PCP who coordinates your care. PPOs do not require this [1][5].\n- **Referrals:** With an HMO, you see your PCP first, and they refer you to an in-network specialist. PPOs don't require referrals for any services [3].\n- **Out-of-network care:** HMOs don't cover out-of-network providers, except in true medical emergencies [2]. PPOs do cover them, but at a higher fee and with a separate deductible [2]. You'll likely save by staying in network [5].\n- **Claims:** With an HMO, you'll likely never file a claim, since the insurer pays providers directly [4]. With a PPO, you may sometimes pay the provider and then file a claim for reimbursement, most commonly for out-of-network care [4].\n\n**Similarities:** Both offer a broad provider network, emergency coverage throughout the U.S., and typically prescription drug coverage [6].\n\n**Which might fit:** An HMO may suit you if lower cost matters most and you don't mind using a PCP to manage your care. A PPO may suit you if you want to keep a doctor or medical team that isn't in your plan's network [6].",
+  "sources": [
+   "humana/humana-medicare-hmo-vs-ppo-network-explainer.html",
+   "humana/humana-medicare-hmo-vs-ppo-network-explainer.html",
+   "humana/humana-medicare-hmo-vs-ppo-network-explainer.html",
+   "humana/humana-medicare-hmo-vs-ppo-network-explainer.html",
+   "humana/humana-medicare-hmo-vs-ppo-network-explainer.html",
+   "humana/humana-medicare-hmo-vs-ppo-network-explainer.html"
+  ],
+  "scores": [
+   0.735,
+   0.687,
+   0.677,
+   0.647,
+   0.64,
+   0.624
+  ]
+ },
+ {
+  "question": "What does a Summary of Benefits and Coverage (SBC) tell me, and how do I compare two plans with it?",
+  "answer": "**What an SBC tells you**\n\n- An SBC is meant to help you choose a health plan. It shows how you and the plan would share the cost of covered health care services [1][3][4].\n- It is only a summary. For full coverage terms, you need to request the complete terms of coverage from the insurer [1][3].\n- It does not include the premium. That cost is provided separately [1][3][4].\n- It lists the coverage period and plan type (e.g., PPO or HMO) and who is covered, such as individual or family [1][3][5].\n- Defined terms such as allowed amount, balance billing, coinsurance, copayment, deductible, and provider are explained in a Glossary [3][4].\n\n**Comparing two plans**\n\nThe excerpts don't give a step-by-step method for comparing SBCs. They do support these points:\n\n- Check the coverage period and plan type on each SBC. These appear at the top [1][3][5].\n- Get the premium separately for each plan, since the SBC doesn't include it [1][3].\n- On HealthCare.gov, you can see a summary of benefits, a plan brochure, a provider directory, and a covered-drug list for each plan while comparing Marketplace plans [2].\n- HealthCare.gov can also tell you whether your doctors, facilities, and prescriptions are covered in network when you compare plans [2].\n- The type of savings you qualify for may affect which plan category fits you best [2].\n\nThe excerpts show only the SBC headers, not the cost-sharing tables (deductibles, copays, coinsurance). So I can't say from them how to read those sections line by line.",
+  "sources": [
+   "general/cms-sbc-sample-completed-english.pdf",
+   "general/healthcare-gov-choose-a-plan-comparing.html",
+   "unitedhealthcare/uhc-2027-sbc-bronze-x-standard-hsa-mi.pdf",
+   "general/cms-sbc-template-english.pdf",
+   "kaiser/kaiser-2027-sbc-eoc-platinum-90-hmo-0-25-ca.pdf",
+   "unitedhealthcare/uhc-2027-sbc-silver-x-standard-mi.pdf"
+  ],
+  "scores": [
+   0.616,
+   0.572,
+   0.545,
+   0.524,
+   0.505,
+   0.503
+  ]
+ },
+ {
+  "question": "Which Kaiser Permanente plan has the lowest deductible, and what is the out-of-pocket maximum?",
+  "answer": "Among the plans with figures in the excerpts, the **Kaiser Permanente Gold 80 HMO** (offered through Covered California) has the lowest deductible. It has **no annual medical deductible** (None/None), and its out-of-pocket maximum is **$9,200 individual / $18,400 family** [2].\n\nThe next lowest deductible among the listed plans is the Gold 80 HMO 750/35 PCP at $750/$1,500, which has the same out-of-pocket maximum [2].\n\nThe excerpts don't give deductible or out-of-pocket maximum amounts for the Platinum 90 HMO 0/25 [1] or the small-business Silver 70 HMO 2500/60 [5]. They also show only some of Kaiser's plans, so I can't say this is the lowest across every plan.",
+  "sources": [
+   "kaiser/kaiser-2027-sbc-eoc-platinum-90-hmo-0-25-ca.pdf",
+   "kaiser/kaiser-2026-enrollment-guide-individual-family-ca.pdf",
+   "kaiser/kaiser-2026-enrollment-guide-individual-family-ca.pdf",
+   "kaiser/kaiser-2026-enrollment-guide-individual-family-ca.pdf",
+   "kaiser/kaiser-2027-sbc-eoc-silver-70-hmo-2500-60-ca.pdf",
+   "kaiser/kaiser-2026-enrollment-guide-individual-family-ca.pdf"
+  ],
+  "scores": [
+   0.577,
+   0.523,
+   0.52,
+   0.508,
+   0.489,
+   0.474
+  ]
+ },
+ {
+  "question": "Does Oscar cover virtual care visits, and how much do they cost?",
+  "answer": "Yes, Oscar covers virtual care, and for most members the visits cost $0, with some exceptions.\n\n**What's covered**\n- Oscar Care comes with every Oscar plan. It includes Virtual Urgent Care and, in some markets, Virtual Primary Care [2].\n- All Oscar members can use Virtual Urgent Care, and it is available in all 50 states. It is not available in US territories or internationally [1][3].\n- Oscar Virtual Care is available 24/7 and can be reached by phone, video, or messaging, depending on your needs [1].\n- Virtual Primary Care varies by market, is only for members 18 and over, and may not be available in your area [1][2].\n\n**Cost**\n- Most members can use Oscar Virtual Care for $0 [1]. Oscar describes it as included with your plan at a $0 copay, with no hidden fees for virtual visits [2].\n- **Exceptions:**\n  - Members with HSA-compatible high-deductible plans or Secure plans have cost sharing for Virtual Urgent Care [3].\n  - For HSA-compatible plans, $0 visits apply only after you meet your deductible [1].\n- Separate services, such as prescriptions or outside testing, may have their own costs [1].\n- Depending on your plan and market, Virtual Primary Care may also offer $0 follow-up services such as Tier 1 drugs and labs. These are not available in California or on any HSA-compatible or Secure plan [2].\n- Benefits can vary by plan. For example, the excerpt on 2022 plans says Secure/Catastrophic members no longer had Virtual Primary Care, and Bronze members lost some $0 extras [2].\n\nCheck your plan documents and the cost shown in your Oscar account before starting a visit [1].",
+  "sources": [
+   "oscar/oscar-member-faqs-find-in-network-care.html",
+   "oscar/oscar-get-coverage-faqs-choosing-a-plan.html",
+   "oscar/oscar-get-coverage-faqs-choosing-a-plan.html"
+  ],
+  "scores": [
+   0.722,
+   0.589,
+   0.485
+  ]
+ },
+ {
+  "question": "What life events qualify me for a Special Enrollment Period?",
+  "answer": "Based on the excerpts, these life events may qualify you for a Special Enrollment Period (SEP):\n\n**Household changes**\n- Getting married [1][2]\n- Having a baby, adopting a child, or placing a child for foster care [1][2]\n- Getting divorced or legally separated *and* losing health insurance. Divorce without losing coverage doesn't qualify [2].\n- Death of someone on your Marketplace plan that causes you to lose your coverage [2]\n- Gaining or becoming a dependent through marriage, birth, adoption, or placement for adoption, or no longer being a dependent [1]\n\n**Move**\n- Moving to a new ZIP code or county [2]\n- Moving to the U.S. from a foreign country or territory [2]\n- Moving to or from a school location (students), a work/living location (seasonal workers), or a shelter or transitional housing [2]\n- Moving only for medical treatment or vacation doesn't qualify [2].\n\n**Loss of coverage** (in the past 60 days, or expected within the next 60 days) [1][2]\n- Job-based coverage, including COBRA and a family member's employer plan [2]\n- Individual coverage, such as a discontinued plan, loss of student plan eligibility, or leaving a plan's service area [2]\n- Medicaid or CHIP (up to 90 days after loss, per [2]), including a child aging out of CHIP [2]\n- Premium-free Medicare Part A (not if lost for nonpayment, or Part B/D only) [2]\n- Coverage through a family member, such as turning 26 [2]\n\n**Other situations**\n- Your insurer made an error in your contract or enrollment [1]\n- Your eligibility for financial help on a Marketplace plan changes [1]\n- Your immigration status changes [1]\n- Gaining membership in a federally recognized t",
+  "sources": [
+   "cigna/cigna-open-enrollment-special-enrollment.html",
+   "general/healthcare-gov-special-enrollment-period.html",
+   "general/healthcare-gov-special-enrollment-period.html"
+  ],
+  "scores": [
+   0.81,
+   0.79,
+   0.673
+  ]
+ },
+ {
+  "question": "Can I get dental coverage for my dog through these plans?",
+  "answer": "The excerpts don't say anything about pet or dog dental coverage, so they can't answer this.\n\nThey do cover human dental benefits only:\n- Oscar doesn't cover routine dental care unless a provider finds a certain type of dental care medically necessary [3].\n- Original Medicare generally doesn't cover dental services, though many Medicare Advantage plans include dental benefits [2].\n\nFor pet coverage, you would need to check with a pet insurance provider.",
+  "sources": [
+   "oscar/oscar-get-coverage-faqs-choosing-a-plan.html",
+   "humana/humana-medicare-faqs.html",
+   "oscar/oscar-get-coverage-faqs-choosing-a-plan.html",
+   "cigna/cigna-copays-deductibles-coinsurance.html"
+  ],
+  "scores": [
+   0.65,
+   0.585,
+   0.498,
+   0.489
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+boto3>=1.43
+botocore[crt]>=1.43   # credentials from `aws login`
+fastapi>=0.115
+uvicorn>=0.30
+PyYAML>=6.0
+duckdb
+pandas
+python-calamine
